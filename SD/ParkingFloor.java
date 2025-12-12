@@ -1,0 +1,29 @@
+package parkingLotSystem;
+
+import java.util.List;
+
+public class ParkingFloor {
+    private String floorId;
+    private List<ParkingSpot> spots;
+
+    public ParkingFloor(String floorId, List<ParkingSpot> spots) {
+        this.floorId = floorId;
+        this.spots = spots;
+    }
+
+    public String getFloorId() {
+        return floorId;
+    }
+
+    public void setFloorId(String floorId) {
+        this.floorId = floorId;
+    }
+
+    public List<ParkingSpot> getSpots() {
+        return spots;
+    }
+
+    public void setSpots(List<ParkingSpot> spots) {
+        this.spots = spots;
+    }
+}
